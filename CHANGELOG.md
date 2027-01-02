@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.0](https://github.com/konono/holoscope/compare/v0.2.0...v0.3.0) (2027-01-02)
+
+
+### Features
+
+* show recent streams above the favorites on phones ([d8f06a8](https://github.com/konono/holoscope/commit/d8f06a89d4116364bdc9318ff373c83cc2eb8c6f))
+* show recent streams above the favorites on phones ([d82828f](https://github.com/konono/holoscope/commit/d82828f324957713a0d6608e3e9cf5d7b1888113))
+
 ## [0.2.0](https://github.com/konono/holoscope/compare/v0.1.0...v0.2.0) (2027-01-02)
 
 
